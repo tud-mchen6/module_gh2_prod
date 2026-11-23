@@ -76,7 +76,7 @@ rule get_shape_water_need:
     input:
         clipped=rules.clip_shape_water_need.output[0],
     output:
-        shape_water_need=temp("<resources_scenarios>/automatic/cutout/{shape}/water_need.txt"),
+        shape_water_need="<resources_scenarios>/automatic/cutout/{shape}/water_need.txt",
     log:
         "<logs_scenarios>/get_shape_water_need_{shape}.log",
     script:
