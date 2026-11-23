@@ -91,7 +91,7 @@ def get_hydrogen_curve(
     vRES_prod = []
     vRES_cost = []
     # Start from the lowest cost vRES
-    if water["prod"].sum() > 0:
+    if (water["prod"].sum() > 0) and (len(water) > 0):
         vRES_prod_total = np.cumsum(vRES_dict["prod"])[-1]
         if len(water["ener"]) > 1:
             # Calculate the step in vRES curve where water curve changes step
