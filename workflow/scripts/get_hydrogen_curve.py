@@ -194,7 +194,7 @@ def get_hydrogen_curve(
         table = pa.table(dict({"gh2_prod": gh2_prod, "gh2_cost": gh2_cost}))
     else:
         print(f"No hydrogen can be produced in {shape}. Output empty parquet")
-        table = pa.table(dict({"gh2_prod": [], "gh2_cost": []}))
+        table = pa.table(dict({"gh2_prod": [0], "gh2_cost": [0]}))
     pq.write_table(table, h2_curve)
 
 
