@@ -3,4 +3,5 @@ resources:
   automatic:
     # Links for automatically downloaded files
     dummy_readme: "https://raw.githubusercontent.com/modelblocks-org/docs/refs/heads/main/README.md"
+    # water demand source: https://doi.org/10.5281/zenodo.20340784, including both reaction water and cooling demand (Wortmann et al. 2026)
     water_need: "https://zenodo.org/records/20340784/files/cooling-water-hydrogen-replication.zip?download=1"

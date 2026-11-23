@@ -75,6 +75,9 @@ def get_hydrogen_curve(
     # Read water consumption (1e-3 m3) per kg produced H2
     with open(water_need, "r") as f:
         water_per_kg = float(f.read())
+    if np.isnan(water_per_kg):
+        # Hard-code default value of water usage. Using the "mid" value shown in Fig.2 of Wortmann et al. 2026
+        water_per_kg = 30
     shape = snakemake.wildcards.shape
 
     # Find out all the water-electricity relations. Unit: kWh/m3
