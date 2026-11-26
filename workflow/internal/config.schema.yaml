@@ -20,7 +20,7 @@ properties:
         electrolyser_lifetime:
           type: number
           description: "Electrolyser lifetime (years)"
-        discount_rate:
+        WACC:
           type: number
           description: "Discount rate"
         util_rate:
@@ -42,7 +42,7 @@ properties:
                   type: number
                 electrolyser_lifetime:
                   type: number
-                discount_rate:
+                WACC:
                   type: number
                 util_rate:
                   type: number
@@ -54,7 +54,7 @@ properties:
         - electrolyser_CAPEX
         - electrolyser_FOM
         - electrolyser_lifetime
-        - discount_rate
+        - WACC
         - util_rate
       additionalProperties: false
 

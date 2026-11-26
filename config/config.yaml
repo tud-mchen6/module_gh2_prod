@@ -9,11 +9,11 @@ scenarios:
     electrolyser_FOM: 0.025
     electrolyser_lifetime: 20
     # discount rate for calculation
-    discount_rate: 0.08
+    WACC: 0.08
     util_rate: 0.6
 
     overrides:
       NAM:
-        discount_rate: 0.12
+        WACC: 0.12
       DEU:
         electrolyser_CAPEX: 2000
