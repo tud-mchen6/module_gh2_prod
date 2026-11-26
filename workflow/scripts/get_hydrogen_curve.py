@@ -170,13 +170,9 @@ def get_hydrogen_curve(
             water_prod = vRES_prod / water["elec_to_water"].iloc[0]
 
         # Calculate LCOH based on given data and the equation
-        discount_rate = config["discount_rate"]
+        WACC = config["WACC"]
         lifetime = config["electrolyser_lifetime"]
-        crf = (
-            discount_rate
-            * (1 + discount_rate) ** lifetime
-            / ((1 + discount_rate) ** lifetime - 1)
-        )
+        crf = WACC * (1 + WACC) ** lifetime / ((1 + WACC) ** lifetime - 1)
         gh2_prod = vRES_prod / config["electrolyser_energy"]  # Unit: kg H2 / year
         # assume same power level all year; conservative assumption
         cap = vRES_prod / 8760 / config["util_rate"]  # Unit: kWel
